@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FinBehavior | Bias Detection AI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="nav">
+    <div class="brand">🧠 FinBehavior Sim</div>
+    <div class="metrics">
+      <div class="port-val">Portfolio: <span class="val-up">$12,450.00</span></div>
+      <div class="risk-score">Nudge Score: <span>A+</span></div>
+    </div>
+  </div>
+
+  <div class="container">
+    <aside class="biases-panel">
+      <h3>Active Cognitive Biases Detected</h3>
+      <div class="bias-list" id="bias-list">
+        <!-- Loss Aversion -->
+        <div class="bias-card warning">
+          <div class="bias-head"><span>Loss Aversion</span> <span class="sev">High</span></div>
+          <p>You held declining asset <b>#TSLA</b> 40% longer than your target rule system allows due to fear of realizing losses.</p>
+          <div class="nudge">💡 <strong>Nudge:</strong> Set an automated stop-loss limit right now to bypass emotional attachment.</div>
+          <button class="nudge-btn">Automate Limit</button>
+        </div>
+        
+        <!-- Recency Bias -->
+        <div class="bias-card">
+          <div class="bias-head"><span>Recency Bias</span> <span class="sev low">Low</span></div>
+          <p>You overweighted tech stocks after last week's rally. Maintain long-term asset allocation strategy.</p>
+        </div>
+      </div>
+    </aside>
+
+    <main class="sim-panel">
+      <!-- Live Trading Simulator -->
+      <div class="market-view">
+        <div class="header-row">
+          <h2>Asset Simulation: <strong>QUANT-X</strong></h2>
+          <div class="timer">Next tick: <span id="tick-timer">00:05</span></div>
+        </div>
+        <div class="chart-box">
+          <canvas id="trading-chart"></canvas>
+        </div>
+        
+        <div class="actions">
+          <button class="trade-btn buy" id="btn-buy">BUY Asset</button>
+          <button class="trade-btn sell" id="btn-sell">SELL Asset</button>
+          <button class="trade-btn hold" id="btn-hold">HOLD (Nudge Recommended)</button>
+        </div>
+      </div>
+    </main>
+  </div>
+  
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
